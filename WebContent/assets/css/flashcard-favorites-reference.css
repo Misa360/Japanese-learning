@@ -1,0 +1,23 @@
+.fc-favorites-page .favorite-subtitle{font-weight:600;color:var(--ink)}
+.fc-favorites-page .favorite-search{max-width:690px}
+.fc-favorites-page .bar{margin-bottom:22px}
+.fc-favorites-page .tab{text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.fc-favorites-page .level label{margin:0}
+.fc-favorites-page .card{min-height:190px;cursor:default}
+.fc-favorites-page .card h3{margin-right:42px;overflow-wrap:anywhere}
+.fc-favorites-page .card h3 a{color:inherit;text-decoration:none}
+.fc-favorites-page .card h3 a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.fc-favorites-page .owner{color:var(--ink)}
+.fc-favorites-page .owner small{display:block;color:var(--muted);font-size:12px;font-weight:500}
+.fc-favorites-page .favorite-menu[hidden]{display:none!important}
+.fc-favorites-page .favorite-menu{display:block;max-height:min(70vh,430px);overflow:auto}
+.fc-favorites-page .favorite-menu form{margin:0}
+.fc-favorites-page .favorite-menu button,.fc-favorites-page .favorite-menu>a{display:flex;align-items:center;gap:10px;width:100%;border:0;border-radius:12px;background:transparent;color:var(--ink);padding:10px 12px;text-align:left;text-decoration:none;font:600 14px 'Be Vietnam Pro',sans-serif;cursor:pointer}
+.fc-favorites-page .favorite-menu button:hover,.fc-favorites-page .favorite-menu>a:hover{background:var(--soft)}
+.fc-favorites-page .favorite-menu button.danger{color:var(--red)}
+.fc-favorites-page .favorite-menu .i{width:18px;height:18px}
+.fc-favorites-page .favorite-save-label{display:block;padding:8px 12px 2px;color:var(--muted);font-size:13px;font-weight:600}
+.fc-favorites-page .favorite-save-label select{display:block;width:100%;margin-top:7px;font:inherit;color:var(--ink)}
+.fc-favorites-page .owner .av{display:grid;place-items:center;color:var(--ink);font-size:13px;font-weight:800;flex:none}
+@media(max-width:1000px){.fc-favorites-page .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.fc-favorites-page .grid{grid-template-columns:1fr}.fc-favorites-page .search{max-width:none}.fc-favorites-page .level{max-width:100%}}

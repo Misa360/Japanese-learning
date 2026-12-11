@@ -1,0 +1,227 @@
+
+body.jl-admin .jl-user-layout.admin-fc-page {
+  --af-bg: #e4f7f5;
+  --af-dot: #b3e5e1;
+  --af-teal: #1ac3b8;
+  --af-ink: #0f3a40;
+  --af-yellow: #ffc733;
+  --af-soft: #eef9f8;
+  --af-muted: #4f6d72;
+  width: min(100% - 40px, 1240px);
+  max-width: 1240px;
+  margin: 28px auto 54px;
+  padding: 32px;
+  border: 2.5px solid var(--af-ink);
+  border-radius: 30px;
+  background-color: var(--af-bg);
+  background-image: radial-gradient(var(--af-dot) 1.5px, transparent 1.5px);
+  background-size: 28px 28px;
+  color: var(--af-ink);
+  font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+}
+
+body.jl-admin .admin-fc-heading {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin: 0 0 24px;
+  padding: 22px 26px;
+  border: 2.5px solid var(--af-ink);
+  border-radius: 26px;
+  background: var(--af-teal);
+  box-shadow: 7px 7px 0 var(--af-ink);
+}
+
+body.jl-admin .admin-fc-mark {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 58px;
+  height: 58px;
+  border: 2.5px solid var(--af-ink);
+  border-radius: 17px;
+  background: var(--af-yellow);
+  box-shadow: 3px 3px 0 var(--af-ink);
+  font-size: 30px;
+  font-weight: 800;
+}
+
+body.jl-admin .admin-fc-eyebrow {
+  margin: 0 0 2px;
+  color: var(--af-ink);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .1em;
+}
+
+body.jl-admin .admin-fc-heading h1 {
+  margin: 0;
+  color: var(--af-ink);
+  font-family: 'Baloo 2', 'Be Vietnam Pro', sans-serif;
+  font-size: clamp(27px, 3.2vw, 38px);
+  font-weight: 800;
+  line-height: 1.08;
+}
+
+body.jl-admin .admin-fc-subtitle {
+  margin: 5px 0 0;
+  color: var(--af-ink);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+body.jl-admin .jl-form.admin-fc-form {
+  display: block;
+  width: min(100%, 1000px);
+  max-width: 1000px;
+  margin: 0;
+  padding: 30px;
+  border: 2.5px solid var(--af-ink);
+  border-radius: 26px;
+  background: #fff;
+  box-shadow: 7px 7px 0 var(--af-ink);
+}
+
+body.jl-admin .admin-fc-section-title {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin: 0 0 24px;
+  padding-bottom: 18px;
+  border-bottom: 2px dashed var(--af-dot);
+}
+
+body.jl-admin .admin-fc-section-title > span {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 42px;
+  height: 42px;
+  border: 2.5px solid var(--af-ink);
+  border-radius: 13px;
+  background: var(--af-yellow);
+  font-family: 'Baloo 2', sans-serif;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+body.jl-admin .admin-fc-section-title h2 {
+  margin: 0;
+  color: var(--af-ink);
+  font-family: 'Baloo 2', 'Be Vietnam Pro', sans-serif;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+body.jl-admin .admin-fc-section-title p {
+  margin: 1px 0 0;
+  color: var(--af-muted);
+  font-size: 14px;
+}
+
+body.jl-admin .admin-fc-field {
+  min-width: 0;
+  margin: 0 0 20px;
+}
+
+body.jl-admin .admin-fc-field label {
+  display: block;
+  margin: 0 0 8px;
+  color: var(--af-ink);
+  font-size: 15px;
+  font-weight: 800;
+}
+
+body.jl-admin .admin-fc-field label span { color: #c34b43; }
+
+body.jl-admin .jl-form.admin-fc-form input:not([type="hidden"], [type="checkbox"]),
+body.jl-admin .jl-form.admin-fc-form textarea,
+body.jl-admin .jl-form.admin-fc-form select {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 54px;
+  margin: 0;
+  padding: 13px 16px;
+  border: 2.5px solid #cfe6e3;
+  border-radius: 16px;
+  background: #f8fcfb;
+  color: var(--af-ink);
+  font: 500 16px/1.45 'Be Vietnam Pro', system-ui, sans-serif;
+  box-shadow: none;
+}
+
+body.jl-admin .jl-form.admin-fc-form textarea { min-height: 132px; resize: vertical; }
+body.jl-admin .jl-form.admin-fc-form select { background-color: #f8fcfb; cursor: pointer; }
+
+body.jl-admin .jl-form.admin-fc-form input::placeholder,
+body.jl-admin .jl-form.admin-fc-form textarea::placeholder { color: #82979a; }
+
+body.jl-admin .jl-form.admin-fc-form input:focus,
+body.jl-admin .jl-form.admin-fc-form textarea:focus,
+body.jl-admin .jl-form.admin-fc-form select:focus {
+  outline: 0;
+  border-color: var(--af-teal);
+  background: #fff;
+  box-shadow: 0 0 0 4px rgb(26 195 184 / 16%);
+}
+
+body.jl-admin .admin-fc-fields-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+body.jl-admin .admin-fc-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 14px;
+  margin-top: 28px;
+  padding-top: 22px;
+  border-top: 2px dashed var(--af-dot);
+}
+
+body.jl-admin .admin-fc-back,
+body.jl-admin .jl-form.admin-fc-form .admin-fc-save {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  min-height: 50px;
+  margin: 0;
+  padding: 10px 22px;
+  border: 2.5px solid var(--af-ink);
+  border-radius: 16px;
+  color: var(--af-ink);
+  font: 800 17px 'Baloo 2', 'Be Vietnam Pro', sans-serif;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+body.jl-admin .admin-fc-back { background: var(--af-soft); }
+body.jl-admin .admin-card-row { display:grid; grid-template-columns:1fr 1.2fr 1fr auto; gap:12px; align-items:end; margin:14px 0; padding:16px; border:2px solid #cfe6e3; border-radius:18px; background:#f8fcfb; }
+body.jl-admin .admin-card-row label { display:grid; gap:7px; color:var(--af-ink); font-weight:800; }
+body.jl-admin .admin-card-row input, body.jl-admin .admin-card-row textarea { box-sizing:border-box; width:100%; min-height:48px; padding:10px 12px; border:2px solid #cfe6e3; border-radius:12px; font:500 15px 'Be Vietnam Pro',sans-serif; }
+body.jl-admin .admin-card-row textarea { min-height:72px; resize:vertical; }
+body.jl-admin .admin-card-remove { min-height:44px; padding:8px 12px; border:2px solid var(--af-ink); border-radius:12px; background:#ffe8e4; color:var(--af-ink); font-weight:800; cursor:pointer; }
+body.jl-admin #adminQuickPaste { margin-bottom:10px; }
+body.jl-admin .jl-form.admin-fc-form .admin-fc-save { background: var(--af-teal); box-shadow: 4px 4px 0 var(--af-ink); }
+body.jl-admin .jl-form.admin-fc-form .admin-fc-save:hover { filter: brightness(.97); }
+body.jl-admin .admin-fc-back:focus-visible,
+body.jl-admin .jl-form.admin-fc-form .admin-fc-save:focus-visible { outline: 3px solid var(--af-yellow); outline-offset: 3px; }
+
+@media (max-width: 720px) {
+  body.jl-admin .jl-user-layout.admin-fc-page { width: calc(100% - 20px); margin: 16px auto 32px; padding: 16px; }
+  body.jl-admin .admin-fc-heading { padding: 17px; gap: 13px; }
+  body.jl-admin .admin-fc-mark { width: 48px; height: 48px; font-size: 24px; }
+  body.jl-admin .jl-form.admin-fc-form { padding: 20px 17px; }
+  body.jl-admin .admin-fc-fields-row { grid-template-columns: 1fr; gap: 0; }
+  body.jl-admin .admin-card-row { grid-template-columns:1fr; }
+}
+
+@media (max-width: 460px) {
+  body.jl-admin .admin-fc-actions { flex-direction: column-reverse; align-items: stretch; }
+  body.jl-admin .admin-fc-back,
+  body.jl-admin .jl-form.admin-fc-form .admin-fc-save { width: 100%; }
+}

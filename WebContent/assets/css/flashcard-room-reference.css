@@ -1,0 +1,88 @@
+.jl-flashcard-surface.fc-room-page{--bg:#e4f7f5;--dot:#b3e5e1;--teal:#5bbfb9;--ink:#1b3a44;--yellow:#f7c752;--cream:#fff5dc;--white:#fff;--soft:#d6f1ef;--line:#d3ecea;--muted:#4f6d72;--red:#c34b43;--pink:#ffd9d3;min-height:calc(100vh - 80px);background-color:var(--bg);background-image:radial-gradient(var(--dot) 1.5px,transparent 1.5px);background-size:28px 28px}
+@media(prefers-color-scheme:dark){.jl-flashcard-surface.fc-room-page:not([data-theme="light"]){--bg:#12292e;--dot:#244148;--teal:#2f7f7a;--ink:#e8f4f3;--white:#1a363d;--soft:#21424a;--cream:#3a3a2a;--line:#2b4a52;--muted:#9bb5b9;--pink:#4a2f33;--red:#ff9a90}}
+.fc-room-page{color:var(--ink);font-family:'Be Vietnam Pro',system-ui,sans-serif}
+.fc-room-page *{box-sizing:border-box}
+.fc-room-page h1,.fc-room-page h2,.fc-room-page h3,.fc-room-page .btn,.fc-room-page .ribbon,.fc-room-page .tab,.fc-room-page .gcard b,.fc-room-page .folder b,.fc-room-page .deck b,.fc-room-page .chipn,.fc-room-page .summary b{font-family:'Baloo 2','Be Vietnam Pro',sans-serif}
+.fc-room-page .wrap{max-width:1000px;margin:0 auto;padding:28px 16px 60px}
+
+.jl-authenticated-shell .jl-flashcard-surface.fc-room-page>main.wrap{width:min(calc(100% - 32px),1000px);max-width:1000px;margin:0 auto!important}
+.fc-room-page .panel{margin:0 0 28px;padding:24px;border:2.5px solid var(--ink);border-radius:28px;background:var(--white);box-shadow:8px 8px 0 var(--ink)}
+.fc-room-page .panel.head{background:var(--teal)}
+.fc-room-page .row{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.fc-room-page .grow{flex:1;min-width:0}
+.fc-room-page .i{width:1.2em;height:1.2em;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.fc-room-page .ibtn{display:grid;place-items:center;flex:none;width:48px;height:48px;padding:0;border:2.5px solid var(--ink);border-radius:14px;background:#fff;color:var(--ink);box-shadow:3px 3px 0 var(--ink);cursor:pointer;transition:transform .1s,box-shadow .1s}
+.fc-room-page .ibtn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.fc-room-page .ibtn .i{width:24px;height:24px}
+.fc-room-page .deck-icon{display:grid;place-items:center;flex:none;width:62px;height:62px;border:2.5px solid var(--ink);border-radius:18px;background:var(--yellow);color:var(--ink);box-shadow:3px 3px 0 var(--ink);transform:rotate(-6deg)}
+.fc-room-page .deck-icon .i{width:32px;height:32px}
+.fc-room-page h1{margin:0;color:#0f2f38;font-size:34px;font-weight:800;line-height:1.1}
+.fc-room-page .sub{max-width:60ch;margin:16px 0 0;color:#0f2f38;font-size:17px;font-weight:600}
+.fc-room-page .step{display:flex;align-items:center;justify-content:space-between;gap:12px 20px;flex-wrap:wrap;margin-bottom:22px}
+.fc-room-page .ribbon{display:inline-block;padding:7px 22px;border:2.5px solid var(--ink);border-radius:18px;background:var(--teal);color:#0f2f38;box-shadow:4px 4px 0 var(--ink);font-size:22px;font-weight:800;transform:rotate(-1.5deg)}
+.fc-room-page .note{margin:0;color:var(--muted);font-size:15px;font-weight:600}
+.fc-room-page h3{margin:0 0 12px;font-size:20px;font-weight:800}
+.fc-room-page .games{position:relative;z-index:1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;pointer-events:auto}
+.fc-room-page .gcard{position:relative;display:flex;align-items:flex-start;gap:16px;padding:18px;border:2.5px solid var(--line);border-radius:22px;background:var(--white);color:var(--ink);font:inherit;text-align:left;cursor:pointer;transition:border-color .15s,background .15s,transform .1s,box-shadow .1s}
+.fc-room-page .gcard,.fc-room-page .tab,.fc-room-page .folder,.fc-room-page .deck,.fc-room-page .chipn{pointer-events:auto;touch-action:manipulation}
+.fc-room-page .gcard:hover{border-color:var(--ink)}
+.fc-room-page .gcard .ico{display:grid;place-items:center;flex:none;width:60px;height:60px;border:2.5px solid var(--ink);border-radius:16px;background:var(--soft);color:var(--ink)}
+.fc-room-page .gcard .ico .i{width:30px;height:30px}
+.fc-room-page .gcard .txt{padding-right:22px}
+.fc-room-page .gcard .txt b{display:block;color:var(--ink);font-size:22px;font-weight:800;line-height:1.2}
+.fc-room-page .gcard .txt span{display:block;margin-top:4px;color:var(--muted);font-size:15px;font-weight:500;line-height:1.45}
+.fc-room-page .gcard .dot{position:absolute;top:14px;right:14px;display:grid;place-items:center;width:24px;height:24px;border:2.5px solid var(--ink);border-radius:50%;background:var(--white)}
+.fc-room-page .gcard.on{border-color:var(--ink);background:var(--cream);box-shadow:5px 5px 0 var(--ink);transform:translate(-1px,-1px)}
+.fc-room-page .gcard.on .ico{background:var(--yellow)}
+.fc-room-page .gcard.on .dot:after{width:10px;height:10px;border-radius:50%;background:var(--ink);content:''}
+.fc-room-page .gcard:focus-visible,.fc-room-page .folder:focus-visible,.fc-room-page .deck:focus-visible,.fc-room-page .chipn:focus-visible,.fc-room-page .btn:focus-visible,.fc-room-page .ibtn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.fc-room-page .tabs{display:inline-flex;gap:4px;max-width:100%;overflow-x:auto;margin-bottom:22px;padding:6px;border:2.5px solid var(--ink);border-radius:20px;background:var(--soft)}
+.fc-room-page .tab{display:inline-flex;align-items:center;gap:8px;padding:6px 24px;border:2.5px solid transparent;border-radius:14px;background:transparent;color:var(--ink);font-size:19px;font-weight:800;white-space:nowrap;cursor:pointer}
+.fc-room-page .tab.on{border-color:var(--ink);background:var(--yellow);color:var(--ink)}
+.fc-room-page .folders{display:grid;gap:14px}
+.fc-room-page .folder{display:flex;flex-direction:column;gap:12px;padding:16px 18px;border:2.5px solid var(--line);border-radius:24px;background:var(--white);color:var(--ink);font:inherit;text-align:left;cursor:pointer;transition:border-color .15s,background .15s,transform .1s,box-shadow .1s}
+.fc-room-page .folder:hover:not(:disabled),.fc-room-page .deck:hover:not(:disabled){border-color:var(--ink)}
+.fc-room-page .folder .top{display:flex;align-items:flex-start;gap:14px}
+.fc-room-page .folder .fi{display:grid;place-items:center;flex:none;width:56px;height:56px;border:2.5px solid var(--ink);border-radius:16px;background:var(--cream)}
+.fc-room-page .folder .fi .i{width:28px;height:28px}
+.fc-room-page .folder b{flex:1;min-width:0;padding-top:4px;font-size:24px;font-weight:800;line-height:1.2;overflow-wrap:anywhere;text-align:left}
+.fc-room-page .folder .tick,.fc-room-page .deck .tick{display:grid;place-items:center;flex:none;width:40px;height:40px;border:2.5px solid var(--ink);border-radius:12px;background:var(--white)}
+.fc-room-page .folder .tick .i,.fc-room-page .deck .tick .i{width:22px;height:22px}
+.fc-room-page .folder .tick .chk,.fc-room-page .deck .tick .chk{display:none}
+.fc-room-page .folder .chips{display:flex;gap:8px;flex-wrap:wrap}
+.fc-room-page .folder .chip{padding:2px 14px;border:2px solid var(--ink);border-radius:999px;background:var(--cream);font-size:15px;font-weight:700}
+.fc-room-page .folder .own{display:flex;align-items:center;gap:10px;font-size:17px;font-weight:700}
+.fc-room-page .folder .av{display:grid;place-items:center;width:36px;height:36px;border:2.5px solid var(--ink);border-radius:50%;background:linear-gradient(135deg,#f58fb0,#f8c850);color:var(--ink);font-size:14px;font-weight:800}
+.fc-room-page .folder.on,.fc-room-page .deck.on{border-color:var(--ink);background:var(--cream);box-shadow:5px 5px 0 var(--ink);transform:translate(-1px,-1px)}
+.fc-room-page .folder.on .tick,.fc-room-page .deck.on .tick{background:var(--yellow)}
+.fc-room-page .folder.on .tick .plus,.fc-room-page .deck.on .tick .plus{display:none}
+.fc-room-page .folder.on .tick .chk,.fc-room-page .deck.on .tick .chk{display:block}
+.fc-room-page .folder:disabled,.fc-room-page .deck:disabled{cursor:not-allowed;opacity:.6;background:var(--soft)}
+.fc-room-page .folder[aria-disabled="true"],.fc-room-page .deck[aria-disabled="true"]{cursor:not-allowed;opacity:.6;background:var(--soft)}
+.fc-room-page .folder:disabled .tick,.fc-room-page .deck:disabled .tick{border-style:dashed}
+.fc-room-page .decks{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.fc-room-page .deck{display:flex;flex-direction:column;gap:6px;min-height:116px;padding:16px 18px;border:2.5px solid var(--line);border-radius:22px;background:var(--white);color:var(--ink);font:inherit;text-align:left;cursor:pointer;transition:border-color .15s,background .15s,transform .1s,box-shadow .1s}
+.fc-room-page .deck .top{display:flex;align-items:center;gap:12px}
+.fc-room-page .deck b{font-size:21px;font-weight:800;line-height:1.2;overflow-wrap:anywhere;text-align:left}
+.fc-room-page .deck .meta,.fc-room-page .deck .fav{padding-left:52px;color:var(--muted);font-size:15px;font-weight:600}
+.fc-room-page .deck .fav{display:inline-flex;align-items:center;gap:6px;color:var(--red);font-weight:700}
+.fc-room-page .deck .fav .i{width:16px;height:16px;fill:currentColor}
+.fc-room-page .count-row{display:flex;align-items:center;justify-content:space-between;gap:16px 24px;flex-wrap:wrap}
+.fc-room-page .count-row h3{margin:0}
+.fc-room-page .count-row p{margin:4px 0 0;color:var(--muted);font-size:15px;font-weight:500}
+.fc-room-page .chipsn{display:inline-flex;gap:4px;padding:6px;border:2.5px solid var(--ink);border-radius:20px;background:var(--soft)}
+.fc-room-page .chipn{min-width:56px;padding:5px 18px;border:2.5px solid transparent;border-radius:14px;background:transparent;color:var(--ink);font-size:19px;font-weight:800;white-space:nowrap;cursor:pointer}
+.fc-room-page .chipn.on{border-color:var(--ink);background:var(--yellow);color:var(--ink)}
+.fc-room-page .hintbox{margin-top:20px;padding:12px 16px;border:2.5px dashed var(--ink);border-radius:18px;background:var(--cream);font-size:15px;font-weight:600;line-height:1.5}
+.fc-room-page .panel.foot{display:flex;align-items:center;justify-content:space-between;gap:16px 24px;flex-wrap:wrap;margin-bottom:0}
+.fc-room-page .summary{flex:1;min-width:220px}
+.fc-room-page .summary b{display:block;font-size:20px;font-weight:800;line-height:1.3}
+.fc-room-page .summary span{color:var(--muted);font-size:15px;font-weight:500}
+.fc-room-page .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 28px;border:2.5px solid var(--ink);border-radius:18px;background:var(--yellow);color:var(--ink);box-shadow:4px 4px 0 var(--ink);font-size:22px;font-weight:800;cursor:pointer;transition:transform .1s,box-shadow .1s}
+.fc-room-page .btn .i{width:24px;height:24px}
+.fc-room-page .btn:active:not(:disabled){transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ink)}
+.fc-room-page .btn:disabled{opacity:.5;cursor:not-allowed;box-shadow:3px 3px 0 var(--ink)}
+.fc-room-page .form-error{min-height:1px;margin:0;color:#b42318;font-weight:800}
+@media(max-width:820px){.fc-room-page .games{grid-template-columns:1fr}}
+@media(max-width:640px){.fc-room-page .wrap{padding:20px 14px 44px}.fc-room-page .panel{padding:20px 18px}.fc-room-page h1{font-size:27px}.fc-room-page .btn{width:100%}.fc-room-page .chipsn{width:100%;justify-content:space-between}.fc-room-page .chipn{flex:1;padding-inline:8px}.fc-room-page .decks{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.fc-room-page *{transition:none!important}}
